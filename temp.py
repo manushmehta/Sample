@@ -21,7 +21,8 @@ def get_discount(price, customer_type):
 
 
 def read_config(file_path):
-    file = open(file_path, "r")
+    with open("filename.txt", "r") as file:
+    content = file.read()
     data = file.read()
     return data
 
